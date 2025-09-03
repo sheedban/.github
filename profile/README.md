@@ -1,63 +1,67 @@
-# شیدبان ☀️
+# Sheedban
 
-**شیدبان** یک پنل مدیریتی (داشبورد) برای مانیتورینگ و مدیریت نیروگاه‌های خورشیدی است که توسط شرکت **فرداد نوآور** طراحی و توسعه داده شده است.  
-این سامانه با استفاده از فریم‌ورک **Next.js** ساخته شده و امکان نمایش اطلاعات لحظه‌ای، تحلیل داده‌ها و مدیریت بهینه منابع انرژی خورشیدی را فراهم می‌کند.  
-
----
-
-## ویژگی‌ها ✨
-- مانیتورینگ لحظه‌ای پنل‌ها و استرینگ‌ها  
-- نمایش تولید انرژی روزانه، ماهانه و سالانه  
-- تحلیل راندمان سیستم و تشخیص مشکلات  
-- گزارش‌گیری پیشرفته و نمودارهای تعاملی  
-- طراحی مدرن و واکنش‌گرا با پشتیبانی از موبایل و دسکتاپ  
+**Sheedban** is an integrated monitoring platform for solar power plants and residential users, developed by **Fardad NoAvar Dornika**.  
+The system provides real-time monitoring, analytics, and efficient management of solar energy resources.  
+It supports both **cloud-hosted** and **self-hosted** deployments, and is accessible via mobile applications and a web dashboard.  
 
 ---
 
-## تکنولوژی‌های استفاده‌شده 🛠️
-- [Next.js](https://nextjs.org/) – فریم‌ورک React برای توسعه وب‌اپلیکیشن‌های سریع و مدرن  
-- [Tailwind CSS](https://tailwindcss.com/) – استایل‌دهی سریع و منعطف  
-- [Chart.js](https://www.chartjs.org/) – نمایش نمودارها و تحلیل داده‌ها  
-- [Docker](https://www.docker.com/) – اجرای پایدار و مقیاس‌پذیر اپلیکیشن  
+## Features
+- Real-time monitoring of panels and strings  
+- Display of daily, monthly, and yearly energy production  
+- System efficiency analysis and issue detection  
+- Advanced reporting and interactive charts  
+- Modern, responsive design with mobile and desktop support  
 
 ---
 
-## نصب و راه‌اندازی 🚀
+## Technologies Used
+- [Next.js](https://nextjs.org/) – React framework for modern, fast web applications  
+- [Tailwind CSS](https://tailwindcss.com/) – Flexible and rapid styling  
+- [Chart.js](https://www.chartjs.org/) – Data visualization and analytics  
+- [Docker](https://www.docker.com/) – Stable and scalable deployment  
 
-### پیش‌نیازها
-- Node.js نسخه ۱۸ یا بالاتر  
-- Docker (اختیاری برای استقرار)  
+---
 
-### مراحل نصب
+## Installation & Setup
+
+### Prerequisites
+- Node.js v18 or higher  
+- Docker (optional, for deployment)  
+
+### Steps
 ```bash
-# کلون کردن پروژه
+# Clone the repository
 git clone https://github.com/fardadnoavar/sheedban.git
 cd sheedban
-```
-# نصب وابستگی‌ها
+
+# Install dependencies
 npm install
 
-# اجرای محیط توسعه
+# Run development server
 npm run dev
-اپلیکیشن اکنون روی آدرس زیر در دسترس است:
-👉 http://localhost:3000
+```
 
-⸻
+The app will be available at:  
+http://localhost:3000  
 
-مشارکت 🤝
+---
 
-ما از مشارکت توسعه‌دهندگان استقبال می‌کنیم.
-برای پیشنهاد ویژگی جدید یا گزارش باگ، لطفاً Issue ایجاد کنید.
+## Contribution
+We welcome contributions from developers.  
+For feature requests or bug reports, please open an Issue.  
 
-⸻
+---
 
-مجوز 📜
+## License
+This software is the property of **Fardad NoAvar Dornika**.  
+Use of the software is free of charge for end users.  
+Any copying, modification, reverse engineering, or distribution of the software without the prior written permission of the company is strictly prohibited.  
 
-این پروژه تحت لایسنس MIT منتشر شده است.
+---
 
-⸻
+## Authors
+- [CyberHuginn](https://github.com/cyberhuginn)  
+- [YousefZare](https://github.com/yousefZare2000)  
 
-توسعه‌دهنده 👨‍💻
-
-شرکت فرداد نوآور
-وب‌سایت | ایمیل
+Developed and maintained by **Fardad NoAvar Dornika**.  
